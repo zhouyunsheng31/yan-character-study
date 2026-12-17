@@ -1,0 +1,3 @@
+docs/_*.png
+docs/_*.jpg
+node_modules/

@@ -1,0 +1,388 @@
+{
+  "url": "http://127.0.0.1:45423/character-study.html",
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "checks": {
+    "no-external-requests": {
+      "ok": true,
+      "detail": {
+        "requests": 1,
+        "external": []
+      }
+    },
+    "boot": {
+      "ok": true,
+      "detail": {
+        "t": 0.251,
+        "outfit": 0,
+        "prev": 0,
+        "transitioning": false,
+        "wipe": {
+          "active": false,
+          "edge": -100,
+          "glow": 0
+        },
+        "gaze": [
+          0,
+          0
+        ],
+        "turn": [
+          0,
+          0
+        ],
+        "tilt": 0,
+        "blink": [
+          0,
+          0
+        ],
+        "smile": 0,
+        "strength": 0.75,
+        "manualYaw": false,
+        "zoom": 1,
+        "pan": [
+          0,
+          0
+        ],
+        "mesh": false,
+        "dragMode": "turn",
+        "theme": "light",
+        "canvas": [
+          842,
+          806
+        ],
+        "hairL": [
+          0,
+          0,
+          0,
+          0,
+          0.1,
+          0,
+          0.1,
+          0,
+          0.2,
+          0,
+          0.3,
+          0
+        ],
+        "hairR": [
+          0,
+          0,
+          0.1,
+          0,
+          0.2,
+          0,
+          0.2,
+          0,
+          0.1,
+          0,
+          -0.2,
+          0
+        ]
+      }
+    },
+    "gaze-follow-mouse": {
+      "ok": false,
+      "detail": {
+        "gaze": [
+          0.488,
+          0.057
+        ],
+        "turn": [
+          0.115,
+          -0.002
+        ]
+      }
+    },
+    "outfit-buttons": {
+      "ok": true,
+      "detail": {
+        "count": 4
+      }
+    },
+    "wipe-mid-transition": {
+      "ok": true,
+      "detail": {
+        "transitioning": true,
+        "wipe": {
+          "active": true,
+          "edge": 1604.7,
+          "glow": 1
+        },
+        "blink": [
+          1,
+          1
+        ],
+        "outfit": 1,
+        "prev": 0
+      }
+    },
+    "outfit-aria-pressed": {
+      "ok": true,
+      "detail": [
+        "false",
+        "true",
+        "false",
+        "false"
+      ]
+    },
+    "queue-second-transition": {
+      "ok": true,
+      "detail": {
+        "outfit": 3,
+        "prev": 1,
+        "transitioning": true
+      }
+    },
+    "outfit-switch-done": {
+      "ok": false,
+      "detail": {
+        "outfit": 3,
+        "wipe": {
+          "active": true,
+          "edge": -100,
+          "glow": 0.741
+        }
+      }
+    },
+    "wink-single-eye": {
+      "ok": true,
+      "detail": [
+        0.933,
+        0
+      ]
+    },
+    "smile-toggle": {
+      "ok": true,
+      "detail": 0.973
+    },
+    "motion-nod": {
+      "ok": true,
+      "detail": {
+        "turn": [
+          0,
+          0.254
+        ]
+      }
+    },
+    "motion-tilt": {
+      "ok": true,
+      "detail": {
+        "tilt": 0.0823,
+        "turn": [
+          0.131,
+          0
+        ]
+      }
+    },
+    "motion-breeze-hair": {
+      "ok": true,
+      "detail": {
+        "hairMag": 22.4,
+        "hairL": [
+          0,
+          0,
+          -0.4,
+          -1.9,
+          -0.8,
+          -0.5,
+          4.5,
+          10.7,
+          16.3,
+          12.4,
+          22.4,
+          7.4
+        ],
+        "hairR": [
+          0,
+          0,
+          -0.3,
+          1.8,
+          -0.6,
+          0.5,
+          4.6,
+          -11.9,
+          16.1,
+          -15.4,
+          21.6,
+          2.9
+        ]
+      }
+    },
+    "yaw-slider": {
+      "ok": true,
+      "detail": {
+        "turn": [
+          0.643,
+          0
+        ],
+        "tilt": -0.0478,
+        "manualYaw": true
+      }
+    },
+    "zoom-buttons": {
+      "ok": true,
+      "detail": 1.488
+    },
+    "mesh-toggle": {
+      "ok": true,
+      "detail": true
+    },
+    "drag-pan": {
+      "ok": true,
+      "detail": [
+        90,
+        50
+      ]
+    },
+    "reset": {
+      "ok": true,
+      "detail": {
+        "t": 24.951,
+        "outfit": 0,
+        "prev": 0,
+        "transitioning": false,
+        "wipe": {
+          "active": false,
+          "edge": -100,
+          "glow": 0
+        },
+        "gaze": [
+          0,
+          0
+        ],
+        "turn": [
+          0,
+          0
+        ],
+        "tilt": 0,
+        "blink": [
+          0,
+          0
+        ],
+        "smile": 0,
+        "strength": 0.75,
+        "manualYaw": false,
+        "zoom": 1,
+        "pan": [
+          0,
+          0
+        ],
+        "mesh": false,
+        "dragMode": "turn",
+        "theme": "light",
+        "canvas": [
+          842,
+          806
+        ],
+        "hairL": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.1,
+          0,
+          0.2,
+          0
+        ],
+        "hairR": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0.1,
+          0,
+          0.2,
+          0,
+          0.4,
+          0
+        ]
+      }
+    },
+    "drag-turn-head": {
+      "ok": false,
+      "detail": [
+        0.474,
+        0.475
+      ]
+    },
+    "theme-dark": {
+      "ok": true,
+      "detail": "dark"
+    },
+    "wheel-zoom": {
+      "ok": true,
+      "detail": 1.616
+    },
+    "about-dialog": {
+      "ok": true,
+      "detail": true
+    },
+    "mobile-no-horizontal-overflow": {
+      "ok": true,
+      "detail": {
+        "sw": 390,
+        "iw": 390,
+        "bw": 390
+      }
+    },
+    "mobile-boot": {
+      "ok": true,
+      "detail": [
+        728,
+        1042
+      ]
+    },
+    "mobile-outfit-click": {
+      "ok": true,
+      "detail": {
+        "outfit": 2,
+        "wipe": {
+          "active": true,
+          "edge": 1561,
+          "glow": 1
+        }
+      }
+    },
+    "mobile-tap-gaze": {
+      "ok": false,
+      "detail": {
+        "gaze": [
+          0,
+          0
+        ],
+        "turn": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "shots": [
+    "preview-desktop.png",
+    "stage-desktop.png",
+    "preview-gaze.png",
+    "preview-wipe.png",
+    "stage-wipe.png",
+    "preview-outfit-school.png",
+    "preview-wink.png",
+    "stage-wink.png",
+    "preview-smile.png",
+    "stage-smile.png",
+    "preview-breeze.png",
+    "preview-mesh.png",
+    "stage-mesh.png",
+    "preview-dark.png",
+    "preview-about.png",
+    "preview-mobile.png",
+    "preview-mobile-wipe.png"
+  ],
+  "desktopRequests": 1,
+  "ok": false
+}
