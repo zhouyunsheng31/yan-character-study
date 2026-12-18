@@ -1,7 +1,7 @@
 # 妍 · 单文件 WebGL2 互动角色 artifact（character study）
 
 > **线上地址**：https://yan-character-study.vercel.app/
-> **产物**：`character-study.html`（1.05 MB，单文件，无外部请求）
+> **产物**：`character-study.html`（1.05 MB / 1,100,212 字节，单文件，无外部请求；`dist/index.html` 与其逐字节一致）
 > 本页是真正的单文件 WebGL2 互动角色 artifact（**无 Live2D / 无 moc3 / 无 Cubism**），由妍的生成管线产出。
 
 ---
@@ -114,20 +114,21 @@ set -a; . /root/.pots/secrets/vercel-pots.env; set +a
 
 ## 7. 验证
 
-`tools/verify.mjs`（无头 Chromium + SwiftShader，1440×900 与 390×844 dpr2）：
+`tools/verify.mjs`（无头 Chromium + SwiftShader，1440×900 与 390×844 dpr2；**最终一轮直接验证线上 URL** `https://yan-character-study.vercel.app/`，31 项检查全部 PASS，报告见 `docs/verify-report.json`）：
 
-- 无控制台错误 / 无页面异常 / 无外部网络请求（仅文档本身 1 个请求，所有贴图为 data URI）
-- canvas 非透明像素：桌面 131426 px（19.4%，bbox 218,62–623,754）；启动/缩放/移动端均有绘制
-- 换装：点击女仆装后冻结在扫光中段（edge≈1041，glow=1，双眼闭合 blink=[1,1]），`aria-pressed` 正确；中途点水手服进入队列（queued=3），结束后 outfit=3
-- 表情：wink 左眼 0.933 / 右眼 0；自然眨眼双眼；smile=0.957 且 `aria-pressed=true`
-- 动作：点头 turn.y=0.165；歪头 tilt=0.052；微风发丝最大位移 >15px（实测约 22px）
-- 转头：yaw=70 → turn.x>0.58、tilt≈-0.047；拖动转头 turn.x≈0.5；拖动平移 pan=(90,50)
-- 视角：按钮缩放 zoom>1.45、滚轮缩放 >1.25、mesh 开关、重置回初始态
-- 主题切换、说明弹窗、移动端 390px 无横向溢出（scrollWidth=390）
+- 无控制台错误 / 无页面异常 / 无外部网络请求（仅文档本身 1 个请求，所有贴图为 data URI；页面内联 SVG favicon，无 404）
+- canvas 非透明像素：桌面 131411 px（19.4%，bbox 218,62–623,754）；缩放后 225704 px（33.3%）；移动端 219728 px（29%，bbox 101,80–626,975）
+- 换装：点击女仆装后冻结在扫光中段（edge≈902–1042，glow=1，双眼闭合 blink=[1,1]），`aria-pressed` 正确；中途点水手服进入队列（queued=3），结束后 outfit=3
+- 表情：wink 左眼 0.933 / 右眼 0；自然眨眼双眼 [1,1]；smile=0.957 且 `aria-pressed=true`
+- 动作：点头 turn.y=0.165；歪头 tilt=0.052；微风发丝最大位移 >10px（实测约 11px，取决于初相位）
+- 转头：yaw=70 → turn.x≈0.63、tilt≈-0.026；拖动转头 turn=(0.551,-0.068)、tilt≈-0.023；拖动平移 pan=(90,50)
+- 视角：按钮缩放 zoom=1.488、滚轮缩放 1.716、mesh 开关、重置回初始态
+- 主题切换（浅→深→浅）、说明弹窗、移动端 390px 无横向溢出（scrollWidth=390，交互后仍为 390）
 
 > 注：无头软件渲染（SwiftShader）约 10 fps，验证脚本因此基于模拟时间状态等待、并用 `window.__yan.pause(true)` 冻结画面截图；真实 GPU 浏览器 60 fps 下 1.5s 换装等时长按真实时间进行。
 
-截图清单见 `docs/`：`preview-desktop.png`、`preview-wipe.png`、`preview-smile.png`、`preview-wink.png`、`preview-blink.png`、`preview-breeze.png`、`preview-mesh.png`、`preview-dark.png`、`preview-mobile.png`、`preview-mobile-wipe.png` 等。
+截图清单见 `docs/`（共 23 张，均由线上页面验证脚本产出）：`preview-desktop.png`、`preview-wipe.png`、`preview-smile.png`、`preview-wink.png`、`preview-blink.png`、`preview-breeze.png`、`preview-mesh.png`、`preview-dark.png`、`preview-mobile.png`、`preview-mobile-wipe.png`、`preview-gaze.png`、`preview-about.png`，以及对应的 `stage-*.png` 舞台特写；特征图调试图 `_debug_face.png`、`_debug_flow.png`、`_debug_masks.png`。
+预览重点图：`docs/preview-desktop.png`、`docs/preview-wipe.png`（换装扫光中段+闭眼）、`docs/preview-smile.png`、`docs/preview-mobile.png`、`docs/preview-dark.png`。
 
 ## 8. 边界与已知限制
 

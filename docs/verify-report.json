@@ -1,5 +1,5 @@
 {
-  "url": "http://127.0.0.1:45423/character-study.html",
+  "url": "https://yan-character-study.vercel.app/?v=1797551862",
   "consoleErrors": [],
   "pageErrors": [],
   "failedRequests": [],
@@ -14,83 +14,38 @@
     "boot": {
       "ok": true,
       "detail": {
-        "t": 0.251,
-        "outfit": 0,
-        "prev": 0,
-        "transitioning": false,
-        "wipe": {
-          "active": false,
-          "edge": -100,
-          "glow": 0
-        },
-        "gaze": [
-          0,
-          0
-        ],
-        "turn": [
-          0,
-          0
-        ],
-        "tilt": 0,
-        "blink": [
-          0,
-          0
-        ],
-        "smile": 0,
-        "strength": 0.75,
-        "manualYaw": false,
-        "zoom": 1,
-        "pan": [
-          0,
-          0
-        ],
-        "mesh": false,
-        "dragMode": "turn",
-        "theme": "light",
         "canvas": [
           842,
           806
         ],
-        "hairL": [
-          0,
-          0,
-          0,
-          0,
-          0.1,
-          0,
-          0.1,
-          0,
-          0.2,
-          0,
-          0.3,
-          0
-        ],
-        "hairR": [
-          0,
-          0,
-          0.1,
-          0,
-          0.2,
-          0,
-          0.2,
-          0,
-          0.1,
-          0,
-          -0.2,
-          0
+        "t": 0.45
+      }
+    },
+    "canvas-drawn": {
+      "ok": true,
+      "detail": {
+        "w": 842,
+        "h": 806,
+        "opaque": 131411,
+        "ratio": 0.194,
+        "bbox": [
+          218,
+          62,
+          623,
+          754
         ]
       }
     },
     "gaze-follow-mouse": {
-      "ok": false,
+      "ok": true,
       "detail": {
         "gaze": [
-          0.488,
-          0.057
+          0.462,
+          -0.025
         ],
         "turn": [
-          0.115,
-          -0.002
+          0.103,
+          -0.028
         ]
       }
     },
@@ -103,18 +58,16 @@
     "wipe-mid-transition": {
       "ok": true,
       "detail": {
-        "transitioning": true,
         "wipe": {
           "active": true,
-          "edge": 1604.7,
+          "edge": 902.7,
           "glow": 1
         },
         "blink": [
           1,
           1
         ],
-        "outfit": 1,
-        "prev": 0
+        "outfit": 1
       }
     },
     "outfit-aria-pressed": {
@@ -129,20 +82,18 @@
     "queue-second-transition": {
       "ok": true,
       "detail": {
-        "outfit": 3,
-        "prev": 1,
-        "transitioning": true
+        "outfit": 1,
+        "queued": 3
       }
     },
     "outfit-switch-done": {
-      "ok": false,
+      "ok": true,
       "detail": {
         "outfit": 3,
-        "wipe": {
-          "active": true,
-          "edge": -100,
-          "glow": 0.741
-        }
+        "blink": [
+          0,
+          0
+        ]
       }
     },
     "wink-single-eye": {
@@ -152,60 +103,67 @@
         0
       ]
     },
+    "blink-both-eyes": {
+      "ok": true,
+      "detail": [
+        1,
+        1
+      ]
+    },
     "smile-toggle": {
       "ok": true,
-      "detail": 0.973
+      "detail": 0.957
+    },
+    "smile-aria-pressed": {
+      "ok": true,
+      "detail": "true"
     },
     "motion-nod": {
       "ok": true,
       "detail": {
         "turn": [
           0,
-          0.254
+          0.165
         ]
       }
     },
     "motion-tilt": {
       "ok": true,
       "detail": {
-        "tilt": 0.0823,
-        "turn": [
-          0.131,
-          0
-        ]
+        "tilt": 0.0522
       }
     },
     "motion-breeze-hair": {
       "ok": true,
       "detail": {
-        "hairMag": 22.4,
+        "hairMag": 10.2,
         "hairL": [
           0,
           0,
-          -0.4,
-          -1.9,
-          -0.8,
+          0.3,
+          -0.1,
+          1.1,
+          -0.3,
+          2.5,
           -0.5,
           4.5,
-          10.7,
-          16.3,
-          12.4,
-          22.4,
-          7.4
+          -0.4,
+          6.6,
+          -2.4
         ],
         "hairR": [
           0,
           0,
-          -0.3,
-          1.8,
-          -0.6,
           0.5,
-          4.6,
-          -11.9,
-          16.1,
-          -15.4,
-          21.6,
-          2.9
+          0,
+          1.8,
+          0,
+          4.2,
+          -0.3,
+          7.4,
+          -1.1,
+          10.2,
+          0.2
         ]
       }
     },
@@ -213,11 +171,10 @@
       "ok": true,
       "detail": {
         "turn": [
-          0.643,
+          0.605,
           0
         ],
-        "tilt": -0.0478,
-        "manualYaw": true
+        "tilt": -0.0254
       }
     },
     "zoom-buttons": {
@@ -227,6 +184,21 @@
     "mesh-toggle": {
       "ok": true,
       "detail": true
+    },
+    "canvas-drawn-zoomed": {
+      "ok": true,
+      "detail": {
+        "w": 842,
+        "h": 806,
+        "opaque": 227327,
+        "ratio": 0.335,
+        "bbox": [
+          117,
+          0,
+          724,
+          805
+        ]
+      }
     },
     "drag-pan": {
       "ok": true,
@@ -238,79 +210,22 @@
     "reset": {
       "ok": true,
       "detail": {
-        "t": 24.951,
         "outfit": 0,
-        "prev": 0,
-        "transitioning": false,
-        "wipe": {
-          "active": false,
-          "edge": -100,
-          "glow": 0
-        },
-        "gaze": [
-          0,
-          0
-        ],
-        "turn": [
-          0,
-          0
-        ],
-        "tilt": 0,
-        "blink": [
-          0,
-          0
-        ],
-        "smile": 0,
-        "strength": 0.75,
-        "manualYaw": false,
         "zoom": 1,
-        "pan": [
-          0,
-          0
-        ],
         "mesh": false,
         "dragMode": "turn",
-        "theme": "light",
-        "canvas": [
-          842,
-          806
-        ],
-        "hairL": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0.1,
-          0,
-          0.2,
-          0
-        ],
-        "hairR": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0.1,
-          0,
-          0.2,
-          0,
-          0.4,
-          0
-        ]
+        "smile": 0
       }
     },
     "drag-turn-head": {
-      "ok": false,
-      "detail": [
-        0.474,
-        0.475
-      ]
+      "ok": true,
+      "detail": {
+        "turn": [
+          0.551,
+          -0.068
+        ],
+        "tilt": -0.0231
+      }
     },
     "theme-dark": {
       "ok": true,
@@ -318,7 +233,7 @@
     },
     "wheel-zoom": {
       "ok": true,
-      "detail": 1.616
+      "detail": 1.716
     },
     "about-dialog": {
       "ok": true,
@@ -334,10 +249,24 @@
     },
     "mobile-boot": {
       "ok": true,
-      "detail": [
-        728,
-        1042
-      ]
+      "detail": {
+        "canvas": [
+          728,
+          1042
+        ],
+        "stats": {
+          "w": 728,
+          "h": 1042,
+          "opaque": 219728,
+          "ratio": 0.29,
+          "bbox": [
+            101,
+            80,
+            626,
+            975
+          ]
+        }
+      }
     },
     "mobile-outfit-click": {
       "ok": true,
@@ -345,22 +274,29 @@
         "outfit": 2,
         "wipe": {
           "active": true,
-          "edge": 1561,
+          "edge": 1041.9,
           "glow": 1
         }
       }
     },
-    "mobile-tap-gaze": {
-      "ok": false,
+    "mobile-drag-turn": {
+      "ok": true,
       "detail": {
-        "gaze": [
-          0,
-          0
-        ],
         "turn": [
-          0,
-          0
+          0.536,
+          -0.113
+        ],
+        "gaze": [
+          0.588,
+          -0.124
         ]
+      }
+    },
+    "mobile-no-overflow-after": {
+      "ok": true,
+      "detail": {
+        "sw": 390,
+        "iw": 390
       }
     }
   },
@@ -368,21 +304,27 @@
     "preview-desktop.png",
     "stage-desktop.png",
     "preview-gaze.png",
+    "stage-gaze.png",
     "preview-wipe.png",
     "stage-wipe.png",
     "preview-outfit-school.png",
     "preview-wink.png",
     "stage-wink.png",
+    "preview-blink.png",
+    "stage-blink.png",
     "preview-smile.png",
     "stage-smile.png",
     "preview-breeze.png",
-    "preview-mesh.png",
+    "stage-breeze.png",
+    "stage-yaw.png",
     "stage-mesh.png",
+    "preview-mesh.png",
+    "stage-drag-turn.png",
     "preview-dark.png",
     "preview-about.png",
     "preview-mobile.png",
     "preview-mobile-wipe.png"
   ],
   "desktopRequests": 1,
-  "ok": false
+  "ok": true
 }

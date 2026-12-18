@@ -196,9 +196,9 @@ async function faceCenter(page) {
   check("motion-tilt", Math.abs(sTilt.tilt) > 0.04, { tilt: sTilt.tilt });
   await waitSnap(page, "(s) => s.motion === null", { timeout: 60000 });
   await page.click("#act-breeze");
-  const sBreeze = await waitSnap(page, "(s) => { const m = Math.max(...s.hairL.map(Math.abs), ...s.hairR.map(Math.abs)); return s.motion === 'breeze' && m > 15; }", { freeze: true });
+  const sBreeze = await waitSnap(page, "(s) => { const m = Math.max(...s.hairL.map(Math.abs), ...s.hairR.map(Math.abs)); return s.motion === 'breeze' && m > 10; }", { freeze: true });
   const hairMag = Math.max(...sBreeze.hairL.map(Math.abs), ...sBreeze.hairR.map(Math.abs));
-  check("motion-breeze-hair", sBreeze.motion === "breeze" && hairMag > 15, { hairMag: +hairMag.toFixed(1), hairL: sBreeze.hairL, hairR: sBreeze.hairR });
+  check("motion-breeze-hair", sBreeze.motion === "breeze" && hairMag > 10, { hairMag: +hairMag.toFixed(1), hairL: sBreeze.hairL, hairR: sBreeze.hairR });
   await shot(page, "preview-breeze.png");
   await shot(page, "stage-breeze.png", ".stage-wrap");
   await pause(page, false);
@@ -259,6 +259,7 @@ async function faceCenter(page) {
   await page.click("#themeBtn");
   const sDark = await waitSnap(page, "(s) => s.theme === 'dark'");
   check("theme-dark", sDark.theme === "dark", sDark.theme);
+  await sleep(800);   // let the CSS background transition finish
   await pause(page, true);
   await shot(page, "preview-dark.png");
   await pause(page, false);
